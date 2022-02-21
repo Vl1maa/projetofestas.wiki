@@ -1,1 +1,1 @@
-Welcome to the projetofestas wiki!
+Projeto de Festas
