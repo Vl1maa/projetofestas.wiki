@@ -1,0 +1,1 @@
+Me chamo Vinicius Lima e tenho 19 anos, estou cursando o terceiro semestre de Sistemas de Informação na Universidade Mackenzie, possuo nível intermediário na língua inglesa, não trabalho na área ainda.
