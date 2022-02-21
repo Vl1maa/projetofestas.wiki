@@ -1,0 +1,1 @@
+Me chamo Gabriel Gimenez, tenho 18 anos, atualmente estou cursando o terceiro semestre de Sistemas de Informação na Universidade Mackenzie, tenho nível avançando na língua inglesa. Não trabalho na área ainda.
