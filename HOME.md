@@ -1,0 +1,2 @@
+O grupo GV é um sistema/site especializado em serviços de festas, o cliente pode navegar pelo catálogo para adquirir as seguintes opções:
+Dj's, Luzes, Animadores de Festa, Comidas, Mesas e Cadeiras, Fotografo.
