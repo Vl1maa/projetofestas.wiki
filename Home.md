@@ -1,1 +1,1 @@
-Welcome to the projetofestas wiki!
+Seja Bem Vindo ao Grupo GV
