@@ -1,3 +1,3 @@
 _**Arquitetura em Camadas**_
-![170116734-b8c4b0ef-c6f8-4345-9ae4-0c39575785e9](https://user-images.githubusercontent.com/100170755/170117087-17a6d5ea-5390-46dd-99cf-326cb93862e6.png)
+![Arquitetura em Camadas (1)](https://user-images.githubusercontent.com/100170755/170117483-5d331a6d-1e16-4aea-b322-aa38aee413d7.png)
 
