@@ -1,9 +1,2 @@
 
-![Diagrama de Sequência - Efetuar Venda](https://user-images.githubusercontent.com/93265560/166807906-fb0cdd12-6563-4dec-80ae-9b0019513ea9.png)
-![Diagrama de Sequência - Fazer Pedido](https://user-images.githubusercontent.com/93265560/166807909-8185e569-a135-47a5-b1f4-26b67092cdec.png)
-![Diagrama de Sequência - Finalizar Pedido](https://user-images.githubusercontent.com/93265560/166807911-17ea83fc-d241-4739-b063-666a9c3f12ad.png)
-![Diagrama de Sequência](https://user-images.githubusercontent.com/93265560/166000299-29a8cf62-65d9-4edd-9c35-1df79ba2813f.png)
-![Diagrama de Classe de Projeto 2 - Classe UML](https://user-images.githubusercontent.com/93265560/167687719-cb68dc56-6f28-4512-8540-1732f68f6d75.png)
-![image](https://user-images.githubusercontent.com/93265560/170127314-142d86a3-8550-42f7-9e6e-273f022fe5ec.png)
-![WhatsApp Image 2022-05-24 at 13 53 48](https://user-images.githubusercontent.com/93265560/170091110-0521b282-8a41-4211-a0e9-82e5d387b685.jpeg)
-
+![image](https://user-images.githubusercontent.com/93265560/170127360-beaaef6a-f9f4-45a1-97ba-d68d119114d2.png)
